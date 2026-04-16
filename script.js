@@ -18,4 +18,20 @@ let data = [
 
 let container = document.getElementById("cardsContainer");
 
+data.forEach((item, index) => {
+    const card = `
+        <div class="card">
+            <div class="top" style="background:${item.color}">
+                ${index }
+            </div>
 
+            <div class="content">
+                <h2>${item.title}</h2>
+                <p>${item.paragraph}</p>
+                <button style="background:${item.color}">Read More</button>
+            </div>
+        </div>
+    `;
+
+    
+});
